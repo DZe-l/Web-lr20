@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пример с jQuery</title>
+    <script src="https://code.jquery.com/jquery-latest.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("button").click(function() {
+                $("#test").hide();
+            });
+        });
+    </script>
+</head>
+<body>
+    <h2>Это заголовок</h2>
+    <p>Это абзац.</p>
+    <p id="test">Это другой абзац, который будет скрыт.</p>
+    <button>Нажмите меня, чтобы скрыть элемент</button>
+</body>
+</html>
